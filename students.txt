@@ -1,0 +1,7 @@
+Name: Anna LastName: Koval Money: 787.764 
+Name: Bogdan LastName: Melnyk Money: 195.2 
+Name: Viktoria LastName: Shevchenko Money: 149.327 
+Name: Dmytro LastName: Tkachenko Money: 78.1636 
+Name: Olena LastName: Petrenko Money: 808.055 
+Name: Fedir LastName: Ivanov Money: 891.509 
+Name: Galyna LastName: Kravchenko Money: 20.2909 
